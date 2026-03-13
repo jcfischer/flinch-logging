@@ -1,0 +1,12 @@
+{
+  "name": "flinch-logging",
+  "version": "1.0.0",
+  "description": "Suppressed counter-signal logging for AI assistants — detect, log, and escalate recurring workarounds, band-aid fixes, and oversized scope",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "cli": "bun run tools/flinch-cli.ts",
+    "test": "bun test"
+  },
+  "license": "MIT"
+}
